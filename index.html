@@ -1,55 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./style.css" />
-
-    <style>
-      a,
-      button,
-      input,
-      select,
-      h1,
-      h2,
-      h3,
-      h4,
-      h5,
-      * {
-        margin: 0;
-        padding: 0;
-        border: none;
-        text-decoration: none;
-        appearance: none;
-        background: none;
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+    
+    <!-- Performance -->
+    <link rel="preconnect" href="https://github.com">
+    <link rel="preconnect" href="https://linkedin.com">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    
+    <!-- Security Meta Tags -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <!-- Primary Meta Tags -->
+    <title>Narwanto - Software Engineer | Backend Developer</title>
+    <meta name="title" content="Narwanto - Software Engineer | Backend Developer">
+    <meta name="description" content="Experienced Backend/Software Engineer with 6+ years expertise in Java, Go, Spring Boot, and Cloud platforms. Specialized in FinTech, Healthcare, and Enterprise solutions.">
+    <meta name="keywords" content="Software Engineer, Backend Developer, Java Developer, Golang Developer, Spring Boot, Cloud Engineering, Jakarta">
+    <meta name="author" content="Narwanto">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://narwa.github.io/">
+    <meta property="og:title" content="Narwanto - Software Engineer | Backend Developer">
+    <meta property="og:description" content="Experienced Backend/Software Engineer with 6+ years expertise in Java, Go, Spring Boot, and Cloud platforms. Specialized in FinTech, Healthcare, and Enterprise solutions.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://narwa.github.io/">
+    <meta property="twitter:title" content="Narwanto - Software Engineer | Backend Developer">
+    <meta property="twitter:description" content="Experienced Backend/Software Engineer with 6+ years expertise in Java, Go, Spring Boot, and Cloud platforms. Specialized in FinTech, Healthcare, and Enterprise solutions.">
+    <meta property="twitter:image" content="https://narwa.github.io/preview.png">
+    
+    <!-- Open Graph Image -->
+    <meta property="og:image" content="https://narwa.github.io/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Schema.org for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Narwanto",
+      "jobTitle": "Software Engineer",
+      "url": "https://narwa.github.io",
+      "sameAs": [
+        "https://www.linkedin.com/in/narwanto/",
+        "https://github.com/narwa"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jakarta",
+        "addressCountry": "ID"
+      },
+      "email": "narwantomail@gmail.com",
+      "description": "Experienced Backend/Software Engineer with 6+ years expertise in Java, Go, Spring Boot, and Cloud platforms. Specialized in FinTech, Healthcare, and Enterprise solutions.",
+      "knowsAbout": ["Java", "Go (Golang)", "Spring Boot", "Cloud Engineering", "Microservices", "Backend Development", "Windsurf", "Vibe", "AI-Assisted Development", "Prompt Engineering"],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "PT. Nostra Solusi Teknologi"
       }
-    </style>
-    <title>Document</title>
-  </head>
-  <body>
-    <div class="hari-pancasila">
-      <img
-        class="vecteezy-garuda-pancasila-logo-of-indonesia-vector-illustration-9767143-1"
-        src="vecteezy-garuda-pancasila-logo-of-indonesia-vector-illustration-9767143-1.png"
-      />
-      <div class="rectangle-33"></div>
-      <div
-        class="_1-ketuhanan-yang-maha-esa-2-kemanusiaan-yang-adil-dan-beradab-3-persatuan-indonesia-4-kerakyatan-yang-dipimpin-oleh-hikmat-kebijaksanaan-dalam-permusyawaratan-perwakilan-5-keadilan-sosial-bagi-seluruh-rakyat-indonesia"
-      >
-        1) Ketuhanan Yang Maha Esa;<br />2) Kemanusiaan yang adil dan
-        beradab;<br />3) Persatuan Indonesia;<br />4) Kerakyatan yang dipimpin
-        oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan;<br />5)
-        Keadilan sosial bagi seluruh rakyat Indonesia.
-      </div>
-      <div class="rectangle-34"></div>
-      <img class="gunungan-sic-new-9" src="gunungan-sic-new-9.png" /><img
-        class="k-1-p-6"
-        src="k-1-p-6.png"
-      />
-      <div class="selamat-hari-lahir-pancasila-1-juni-2023">
-        Selamat Hari Lahir Pancasila 1 Juni 2023
-      </div>
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    
+    <!-- Robots Meta Tag -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Language and Region -->
+    <meta name="language" content="English">
+    <meta name="geo.region" content="ID-JK">
+    <meta name="geo.placename" content="Jakarta">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="container">
+        <!-- Dark mode toggle -->
+        <button id="dark-mode-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <span class="theme-toggle-icon">🌓</span>
+        </button>
+        <div class="header">
+            <h1>NARWANTO</h1>
+            <h2>SOFTWARE ENGINEER</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="#" class="email-protect" data-email="narwantomail@gmail.com"><span>Email Me</span></a>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Jakarta, Indonesia</span>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <a href="https://www.linkedin.com/in/narwanto/" target="_blank"><span>LinkedIn Profile</span></a>
+                </div>
+                <div class="contact-item">
+                    <span>🔗</span>
+                    <a href="https://github.com/narwa" target="_blank"><span>GitHub Profile</span></a>
+                </div>
+                <div class="contact-item download-cv">
+                    <span>📄</span>
+                    <a href="Narwanto-Software-Engineer-CV.pdf" download><span>Download CV</span></a>
+                </div>
+            </div>
+        </div>
+        
+        <div id="main-content" class="content" role="main">
+            <div class="section">
+                <h3>Professional Summary</h3>
+                <div class="summary">
+                    Experienced Backend/Software Engineer with 6+ years of expertise in designing, developing, and maintaining robust server-side applications across diverse industries including FinTech, Healthcare, Property, and Logistics. Proven track record in microservices architecture, cloud platforms, and modern development practices.
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Work Experience</h3>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div>
+                            <div class="job-title">Software Engineer</div>
+                            <div class="company">PT. Nostra Solusi Teknologi</div>
+                        </div>
+                        <div class="duration">2018 - Present</div>
+                    </div>
+                    <p>Leading backend development initiatives across multiple client projects, specializing in system architecture, third-party integrations, and scalable solution delivery. Expertise in modern technologies including Spring Boot, microservices, cloud platforms, and agile methodologies.</p>
+                    
+                    <div class="project">
+                        <div class="project-title">XL Smart</div>
+                        <div class="project-duration">September 2025 - Current</div>
+                        <p>Analyzed and optimized existing system architectures while collaborating with internal development teams to build and maintain scalable applications. Developed proof-of-concept solutions for new system designs using modern tech stack.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Go (Golang)</span>
+                            <span class="tech-tag">Echo Framework</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Grafana</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">BCA Finance</div>
+                        <div class="project-duration">April 2025 - August 2025</div>
+                        <p>Enhanced and maintained existing applications, implementing new features and delivering change requests for financial services applications.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Spring Boot 2</span>
+                            <span class="tech-tag">Windows Server</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">MS SQL Server</span>
+                            <span class="tech-tag">Vue.js</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">PT Indo Container Line</div>
+                        <div class="project-duration">23 months</div>
+                        <p>Led the development of a new system to digitize the container booking process. Focused on backend implementation and cloud deployment for logistics optimization.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Spring Boot 3</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Nuxt.js</span>
+                            <span class="tech-tag">Cloud Run</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">GCP</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">National Hospital</div>
+                        <div class="project-duration">12 months</div>
+                        <p>Developed backend for healthcare application facilitating teleconsultation, offline consultation scheduling, and lab reservations.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Twilio</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">RabbitMQ</span>
+                            <span class="tech-tag">GCP</span>
+                            <span class="tech-tag">Kubernetes</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">Cartula Health</div>
+                        <div class="project-duration">11 months</div>
+                        <p>Backend Engineer for healthcare application serving India and Australia regions using microservices architecture.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Microservices</span>
+                            <span class="tech-tag">Spring Cloud</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">RabbitMQ</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Java 11</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">FIF Group</div>
+                        <div class="project-duration">10 months</div>
+                        <p>Re-engineered rental application, migrating to modern microservice architecture and implementing new backend services.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Oracle DB</span>
+                            <span class="tech-tag">MyBatis</span>
+                            <span class="tech-tag">LDAP</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">Additional Projects</div>
+                        <div class="project-duration">Various durations</div>
+                        <p>Contributed to multiple projects including payroll systems (PT. Abhitech Matra Indah), FinTech applications (PT. SimpleFi), property management (Astra Property), and system integrations (PT. Global Teknologi Media Integrasi).</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Microservices</span>
+                            <span class="tech-tag">Oracle DB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Programming Languages</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">Java</span>
+                            <span class="skill-item">Go (Golang)</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Frameworks</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">Spring Boot</span>
+                            <span class="skill-item">Quarkus</span>
+                            <span class="skill-item">Echo</span>
+                            <span class="skill-item">Spring Cloud</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Databases</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">PostgreSQL</span>
+                            <span class="skill-item">MySQL</span>
+                            <span class="skill-item">Oracle DB</span>
+                            <span class="skill-item">MS SQL Server</span>
+                            <span class="skill-item">NoSQL</span>
+                            <span class="skill-item">Redis</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Cloud & DevOps</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">Google Cloud Platform</span>
+                            <span class="skill-item">AWS</span>
+                            <span class="skill-item">Kubernetes</span>
+                            <span class="skill-item">Docker</span>
+                            <span class="skill-item">Jenkins</span>
+                            <span class="skill-item">CI/CD</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Tools & Technologies</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">RESTful APIs</span>
+                            <span class="skill-item">Microservices</span>
+                            <span class="skill-item">RabbitMQ</span>
+                            <span class="skill-item">Unit Testing</span>
+                            <span class="skill-item">SonarQube</span>
+                            <span class="skill-item">Grafana</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>AI & Development Tools</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">Windsurf</span>
+                            <span class="skill-item">Vibe</span>
+                            <span class="skill-item">AI-Assisted Development</span>
+                            <span class="skill-item">Code Generation</span>
+                            <span class="skill-item">Prompt Engineering</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Methodologies</h4>
+                        <div class="skill-list">
+                            <span class="skill-item">Agile/Scrum</span>
+                            <span class="skill-item">Jira</span>
+                            <span class="skill-item">Git</span>
+                            <span class="skill-item">Code Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Education</h3>
+                <div class="education-item">
+                    <div class="degree">Bachelor Degree, Computer Science</div>
+                    <div class="university">Satya Wacana Christian University</div>
+                    <div class="year">2017</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Certifications</h3>
+                <div class="certification">
+                    <a href="https://www.credly.com/badges/b27e5acb-be6f-4fa0-828d-ca6006cf8bbf/public_url" target="_blank" class="certification-link">
+                        <strong>Google Cloud Platform - Associate Cloud Engineer Certification</strong>
+                        <p>Certified in Google Cloud Platform services, architecture, and best practices.</p>
+                        <span class="verify-badge">🔍 Verify Certificate</span>
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
-  </body>
+    <script src="js/main.js"></script>
+</body>
 </html>

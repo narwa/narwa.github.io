@@ -1,0 +1,21 @@
+{
+    "name": "Narwanto - Software Engineer Portfolio",
+    "short_name": "Narwanto",
+    "description": "Professional portfolio of Narwanto, a Software Engineer specializing in Backend Development",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f8f9fa",
+    "theme_color": "#667eea",
+    "icons": [
+        {
+            "src": "favicon-16x16.png",
+            "sizes": "16x16",
+            "type": "image/png"
+        },
+        {
+            "src": "favicon-32x32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        }
+    ]
+}

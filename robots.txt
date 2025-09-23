@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://narwa.github.io/sitemap.xml

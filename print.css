@@ -1,0 +1,85 @@
+@media print {
+    body {
+        background: white;
+        color: black;
+        font-size: 12pt;
+    }
+
+    .container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+    }
+
+    .header {
+        background: white !important;
+        color: black;
+        padding: 20px 0;
+    }
+
+    .contact-item {
+        background: none !important;
+        color: black;
+    }
+
+    .contact-item a {
+        color: black;
+    }
+
+    .download-cv {
+        display: none !important;
+    }
+
+    .section h3 {
+        color: black;
+        border-bottom-color: black;
+    }
+
+    .experience-item, .summary, .skill-category, .education-item {
+        background: white !important;
+        border-left: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    .skill-item {
+        background: white !important;
+        color: black !important;
+        border: 1px solid #ccc;
+    }
+
+    .tech-tag {
+        background: white !important;
+        color: black !important;
+        border: 1px solid #ccc;
+    }
+
+    .certification {
+        background: white !important;
+        border: 1px solid #ccc;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 10pt;
+        font-style: italic;
+    }
+
+    a[href^="mailto:"]:after {
+        content: "";
+    }
+
+    a[href^="tel:"]:after {
+        content: "";
+    }
+
+    @page {
+        margin: 2cm;
+    }
+}
