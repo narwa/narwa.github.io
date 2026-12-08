@@ -95,16 +95,18 @@
 
     <div class="container">
         <!-- Dark mode toggle -->
-        <button id="dark-mode-toggle" class="theme-toggle" aria-label="Toggle dark mode">
-            <span class="theme-toggle-icon">🌓</span>
+        <button id="dark-mode-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+            <span aria-hidden="true">◐</span> <span>Theme</span>
         </button>
         <div class="header">
+            <p class="eyebrow">Backend engineering · Jakarta, Indonesia</p>
             <h1>NARWANTO</h1>
             <h2>SOFTWARE ENGINEER</h2>
+            <p class="header-intro">Building reliable backend systems for businesses and the people they serve.</p>
             <div class="contact-info">
                 <div class="contact-item">
                     <span>📧</span>
-                    <a href="#" class="email-protect" data-email="narwantomail@gmail.com"><span>Email Me</span></a>
+                    <a href="mailto:narwantomail@gmail.com"><span>Email Me</span></a>
                 </div>
                 <div class="contact-item">
                     <span>📍</span>
@@ -124,16 +126,23 @@
                 </div>
             </div>
         </div>
+        <nav class="section-nav" aria-label="Portfolio sections">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#certifications">Certification</a>
+        </nav>
         
         <div id="main-content" class="content" role="main">
-            <div class="section">
+            <div class="section" id="about">
                 <h3>Professional Summary</h3>
                 <div class="summary">
                     Experienced Backend/Software Engineer with 6+ years of expertise in designing, developing, and maintaining robust server-side applications across diverse industries including FinTech, Healthcare, Property, and Logistics. Proven track record in microservices architecture, cloud platforms, and modern development practices.
                 </div>
             </div>
             
-            <div class="section">
+            <div class="section" id="experience">
                 <h3>Work Experience</h3>
                 
                 <div class="experience-item">
@@ -244,7 +253,7 @@
                 </div>
             </div>
             
-            <div class="section">
+            <div class="section" id="skills">
                 <h3>Technical Skills</h3>
                 <div class="skills-grid">
                     <div class="skill-category">
@@ -318,7 +327,7 @@
                 </div>
             </div>
             
-            <div class="section">
+            <div class="section" id="education">
                 <h3>Education</h3>
                 <div class="education-item">
                     <div class="degree">Bachelor Degree, Computer Science</div>
@@ -327,7 +336,7 @@
                 </div>
             </div>
             
-            <div class="section">
+            <div class="section" id="certifications">
                 <h3>Certifications</h3>
                 <div class="certification">
                     <a href="https://www.credly.com/badges/b27e5acb-be6f-4fa0-828d-ca6006cf8bbf/public_url" target="_blank" class="certification-link">

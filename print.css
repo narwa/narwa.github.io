@@ -1,4 +1,12 @@
 @media print {
+    :root, .dark-mode {
+        --text: #000;
+        --muted: #333;
+        --accent: #000;
+        --border: #ccc;
+        --surface-alt: #fff;
+    }
+
     body {
         background: white;
         color: black;
@@ -17,6 +25,9 @@
         color: black;
         padding: 20px 0;
     }
+    .header h2, .header-intro, .eyebrow {
+        color: black;
+    }
 
     .contact-item {
         background: none !important;
@@ -28,6 +39,9 @@
     }
 
     .download-cv {
+        display: none !important;
+    }
+    .theme-toggle, .section-nav, .skip-link {
         display: none !important;
     }
 
